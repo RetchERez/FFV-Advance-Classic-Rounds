@@ -156,8 +156,8 @@ Tested means Classic Rounds v1.1 was applied last, the game was started from pow
 
 | File | CRC32 | SHA-256 |
 |---|---|---|
-| `FFV_Adv_EU_Classic_Rounds_v1.1.zip` | `34CF218F` | `3b53d4a6f144f3af8b587afd80ebd63ae6adbe9a3433c37a8802bf17f1cc944b` |
-| `FFV_Adv_USA_Classic_Rounds_v1.1.zip` | `4395FB49` | `2cfe89ac1a868b103dcf32699568c39aa12597a57251732f972e9bb9fad87822` |
+| `FFV_Adv_EU_Classic_Rounds_v1.1.zip` | `FB86D6AF` | `f81a55457103434e0e30fe757bbda3ae20f40874fc4835cac503238e4da53ee2` |
+| `FFV_Adv_USA_Classic_Rounds_v1.1.zip` | `8C5AD113` | `05cf1d5a00a60cab93744fe656b268192bd24d7531eac862298af84d70a7e6d2` |
 | Europe, patched ROM | `6F9D3D69` | `9247ee0efffb9b70aa74b8390db31c915153be2000181c8285aa6537112da5fc` |
 | USA, patched ROM | `C760C37A` | `f393d0483f869b42fde5ee5486ab6a8796d2fa616feeb82ea6b17b47630d00de` |
 
