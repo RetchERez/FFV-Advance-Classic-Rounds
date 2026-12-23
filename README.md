@@ -70,50 +70,66 @@ How often the faster fighter goes first, with equal gear weight:
 
 Make a backup of your ROM and your save before patching. Coming from v1.0? Patch a clean ROM again and keep your save.
 
-## Compatibility chart
+## Compatibility
 
-| Hack | Europe | USA |
-|---|:---:|:---:|
-| Sound Restoration v3.0 (Bregalad, ipatix, Dwedit) | Works | Works |
-| Sound Restoration v3.0, orchestra intro | Works | - |
-| Color Restoration and Improvement (Piggy Chan!) | Works | - |
-| Font Facelift v0.2 SLIM (FlamePurge) | Works | - |
-| Font Facelift v0.2 THICK (FlamePurge) | Works | - |
-| No Gradients (lightbulb-sun) | Works | Works |
-| Dialogue Box Patch (lightbulb-sun) | - | Works |
-| Action Growth v1.7 (Retch) | - | Works |
-| Custom Classes v1.5 (ludmeister) | - | Works |
-| Ian's Balance Hack v1.21 | - | Works |
-| Waddler balance hack | - | Works |
-| CanOfWorms balance hack | - | Works |
-| Level 255 and Uncapped (GardyChan420) | - | Not tested |
+| Hack | Version | USA | Europe |
+|---|---|---|---|
+| Sound Restoration (Bregalad, ipatix, Dwedit) | 3.0 | Tested | Tested |
+| Sound Restoration, orchestra intro (Bregalad, ipatix, Dwedit) | 3.0 | - | Tested |
+| Color Restoration and Improvement (Piggy Chan!) |  | - | Tested |
+| No Gradients (lightbulb-sun) | 2023-07-17 | Tested | Tested |
+| Dialogue Box Patch (lightbulb-sun) | 2024-09-21 | Tested | - |
+| Font Facelift, slim (FlamePurge) | 0.2 | - | Tested |
+| Font Facelift, thick (FlamePurge) | 0.2 | - | Tested |
+| Action Growth (Retch) | 1.7 | Tested | - |
+| Custom Classes (ludmeister) | 1.5 | Tested | - |
+| Ian's Balance Hack | 1.21 | Tested | - |
+| Waddler balance hack |  | Tested | - |
+| CanOfWorms balance hack |  | Tested | - |
+| Level 255 (GardyChan420) |  | Tested | - |
+| 1A Uncapped Coefficients (GardyChan420) |  | Tested | - |
+| 1B Uncapped Coefficients (GardyChan420) |  | Tested | - |
+| 5 Digit Damage Popup (GardyChan420) |  | Tested | - |
+| Job Mastery Stacking, 3 Digit Fixed (GardyChan420) |  | Tested | - |
+| Job Mastery Stacking, Wide Damage Preview (GardyChan420) |  | Tested | - |
 
-- Works: started from power on with a battery save, then fought six enemy groups by script, with one turn each per round and no freeze
-- Not tested: Classic Rounds reads the raised limit, so it should work, but the real files have not been tried
-- A dash means that hack was not tried on that version; most are only made for the other one
+### Used together
 
-**Tested together, Europe**
+| Hacks | USA | Europe |
+|---|---|---|
+| Color + No Gradients + Font Facelift slim + Sound | - | Tested |
+| Color + Font Facelift thick + Sound | - | Tested |
+| Color + Font Facelift slim + orchestra Sound | - | Tested |
+| Font Facelift thick + orchestra Sound | - | Tested |
+| No Gradients + orchestra Sound | - | Tested |
+| Action Growth + No Gradients + Dialogue Box + Sound | Tested | - |
+| Custom Classes + No Gradients + Dialogue Box + Sound | Tested | - |
+| Ian's Balance Hack + No Gradients + Dialogue Box + Sound | Tested | - |
+| Waddler + No Gradients + Dialogue Box + Sound | Tested | - |
+| CanOfWorms + No Gradients + Dialogue Box + Sound | Tested | - |
+| Level 255 + No Gradients + Dialogue Box + Sound | Tested | - |
+| 1A Uncapped Coefficients + No Gradients + Dialogue Box + Sound | Tested | - |
+| 1B Uncapped Coefficients + No Gradients + Dialogue Box + Sound | Tested | - |
 
-- Color, No Gradients, Font Facelift SLIM and Sound
-- Color, Font Facelift THICK and Sound
-- Color, Font Facelift SLIM and Sound with the orchestra intro
-- Font Facelift THICK and Sound with the orchestra intro
-- No Gradients and Sound with the orchestra intro
+### Do not combine
 
-**Tested together, USA**
+| Hacks | Region | Why |
+|---|---|---|
+| Font Facelift slim + thick | Europe | Two versions of the same font; pick one |
+| Sound Restoration + its orchestra intro version | Europe | Two versions of the same hack; pick one |
+| Any two of Action Growth, Custom Classes, Ian's, Waddler and CanOfWorms | USA | Most of them change the same data; pick one |
+| Action Growth + any GardyChan420 hack | USA | They change some of the same data |
+| Any two GardyChan420 hacks | USA | Each patch already includes the ones it builds on; pick one |
 
-- Any one gameplay hack with No Gradients, Dialogue Box Patch and Sound
+### Patch order
 
-**Do not combine**
+1) Gameplay hack (USA) or color (Europe)
+2) No Gradients and Dialogue Box
+3) Font
+4) Sound
+5) Classic Rounds, always last
 
-- Font Facelift SLIM and THICK; pick one
-- The two kinds of Sound Restoration; pick one
-- The gameplay hacks (Action Growth, Custom Classes, Ian's, Waddler and CanOfWorms); pick one
-
-**Patch order**
-
-- Europe: color, No Gradients, font, sound, then Classic Rounds last
-- USA: gameplay hack, No Gradients or Dialogue Box, sound, then Classic Rounds last
+Tested means Classic Rounds v1.1 was applied last, the game was started from power on and six battles were run by script. A dash means we know of no patch for that version.
 
 ## Tested
 
@@ -129,12 +145,12 @@ Make a backup of your ROM and your save before patching. Coming from v1.0? Patch
 - Preemptive strikes and back attacks
 - Battles in all five languages on the Europe version
 - Regular battery saves load and play
+- Agility above 99 with the Uncapped hacks
 
 ## Good to know
 
 - All testing was done by script in an emulator, with cheats to keep fights going and to start each battle; nobody has played this version from start to finish yet
 - Not tested on real hardware
-- Hacks that raise the Agility limit, such as Level 255 and Uncapped, should work, but the real files have not been tested
 
 ## File checksums
 
